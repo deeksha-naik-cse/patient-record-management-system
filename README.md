@@ -28,5 +28,4 @@ This project is a simple menu-driven application developed using python. It help
 This is an educational project. Use fictional patient information only.
 
 ## PROJECT SCREENSHOT
-![PATIENT MANAGEMENT SYSTEM]
-(project-screenshot.png)
+![PATIENT MANAGEMENT SYSTEM](project-screenshot.png)
